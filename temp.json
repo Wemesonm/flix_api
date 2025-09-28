@@ -1,0 +1,149 @@
+{
+  {
+    "users": {
+      "id": "int",
+      "name": "string",
+      "login": "string",
+      "firstName": "string",
+      "lastName": "string",
+      "email": "string",
+      "activated": "boolean",
+      "langKey": "string",
+      "imageUrl": "string",
+      "resetDate": "string"
+    },
+    {
+      "drink-types": {
+        "id": "int",
+        "name": "string"
+      }
+    },
+    {
+      "processes": {
+        "id": "int",
+        "name": "string"
+      }
+    },
+    {
+      "glass-types": {
+        "id": "int",
+        "name": "string",
+        "capacity": "number"
+      }
+    },
+    {
+      "ice-types": {
+        "id": "int",
+        "name": "string"
+      }
+    },
+    {
+      "beverages": {
+        "id": "int",
+        "name": "string",
+        "where": "string",
+        "type": "string",
+        "alcohol": "number",
+        "unit": "number"
+      }
+    },
+    {
+      "ingredients": {
+        "id": "int",
+        "name": "string",
+        "unit": "number"
+      }
+    },
+    {
+      "garnishes": {
+        "id": "int",
+        "name": "string",
+        "unit": "number"
+      }
+    },
+    {
+      "unit": {
+        "id": "int",
+        "name": "string"
+      }
+    },
+    {
+      "production-steps": {
+        "id": "int",
+        "drinkName": "string",
+        "step": "number",
+        "isAutomatic": "boolean",
+        "itemName": "string",
+        "itemQty": "number",
+        "unit": "string"
+      }
+    },
+    {
+      "units": [
+        {
+          "id": 1,
+          "name": "fl oz",
+          "type": "Volume"
+        },
+        {
+          "id": 2,
+          "name": "cup",
+          "type": "Volume"
+        },
+        {
+          "id": 3,
+          "name": "tsp",
+          "type": "Volume"
+        },
+        {
+          "id": 4,
+          "name": "tbsp",
+          "type": "Volume"
+        },
+        {
+          "id": 5,
+          "name": "oz",
+          "type": "Peso"
+        },
+        {
+          "id": 6,
+          "name": "pint",
+          "type": "Volume"
+        },
+        {
+          "id": 7,
+          "name": "quart",
+          "type": "Volume"
+        },
+        {
+          "id": 8,
+          "name": "gallon",
+          "type": "Volume"
+        },
+        {
+          "id": 9,
+          "name": "lb",
+          "type": "Peso"
+        },
+        {
+          "id": 10,
+          "name": "dash",
+          "type": "Medida Culinária Informal"
+        }
+      ]
+    },
+    {
+      "drinks": {
+        "id": "int",
+        "name": "string",
+        "where": "string",
+        "type": "string",
+        "subType": "string",
+        "glassware": "string",
+        "process": "string",
+        "iceType": "string",
+        "imgCover": "string",
+        "imgGlass": "string"
+      }
+    },
+  }
